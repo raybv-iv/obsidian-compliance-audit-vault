@@ -1,0 +1,10 @@
+{
+  "id": "rbviv-compliance-audit-vault",
+  "name": "Compliance & Hash-Chained Audit Vault",
+  "version": "2.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Verifies YAML compliance frontmatter, seals Markdown evidence vaults with SHA-256 hash chains, and exports SOC2/ISO-27001 evidence bundles.",
+  "author": "RBVIV Systems",
+  "authorUrl": "https://github.com/raybv-iv",
+  "isDesktopOnly": false
+}
