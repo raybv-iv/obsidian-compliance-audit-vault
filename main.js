@@ -7,6 +7,7 @@
  * Security invariant: ZERO client-side HMAC secrets; all paid entitlements are enforced server-side.
  */
 
+const PLUGIN_VERSION = '2.1.0';
 const FREE_PREVIEW_NOTE_LIMIT = 3;
 const PAID_APIFY_WCAG_ENDPOINT = 'https://api.apify.com/v2/acts/rbviv-systems~wcag-eaa-storefront-auditor/run-sync-get-dataset-items';
 const PAID_X402_MCP_ENDPOINT = 'https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp';
