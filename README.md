@@ -10,4 +10,4 @@ Download `main.js` and `manifest.json` from [Releases](https://github.com/raybv-
 ## Publisher & Support
 - **Studio:** RBVIV Systems (https://github.com/raybv-iv)
 - **Compliance Hub:** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/
-- **Support:** `ops@rbviv-x402.workers.dev`
+- **Support:** `290066404+raybv-iv@users.noreply.github.com`

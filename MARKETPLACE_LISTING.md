@@ -26,7 +26,7 @@ Every unpatched storefront leaks revenue twice: autonomous AI shopping agents dr
 | Active Page / Workspace Audits | 3 Local Audits Included | Unlimited API & CI/CD Runs | 100 to 50,000+ Storefront URLs | Full Multi-Locale Estate |
 | 1-Click Copyable JSON-LD, ARIA & UCP Fixes | Included | Automated JSON / SARIF Patch Output | Bulk CSV + Executive PDF Export | Merged Production Git PRs |
 | EU EAA, WCAG 2.2 AA & EU AI Act Art. 50 Checks | Local DOM Rules | Signed SHA-256 Compliance Evidence | Scheduled Weekly Regression Crawl | Counsel-Ready Evidence Binder |
-| Direct Launch / Activation | Built-In Immediately | [Connect `x402` MCP](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp) | [Run Apify Batch Crawl](https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor) | [Request Turnkey Scope](mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation) |
+| Direct Launch / Activation | Built-In Immediately | [Connect `x402` MCP](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp) | [Run Apify Batch Crawl](https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor) | [Request Turnkey Scope](https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation) |
 
 ## Verified Screenshot & Visual Merchandising Gallery (1-to-1 Asset Mapping)
 - `01_screenshot_instant_scorecard_1280x800.png` — **Instant `<1s` Graded `A–F` Compliance & AI-Checkout Revenue-Leak Scorecard:** Shows statutory EU EAA / ADA exposure estimate, AI-agent cart drop percentage, interactive severity filter pills (`Critical`, `AI-Checkout UCP/ACP`, `WCAG 2.2 AA`, `EU AI Act`), and passed/failed DOM rules.
@@ -48,7 +48,7 @@ Every unpatched storefront leaks revenue twice: autonomous AI shopping agents dr
 - **Free Interactive Readiness & Fee Calculator:** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Apify Store Full-Catalog Batch Crawler (`$0.025/page`):** https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
 - **Live Base USDC `x402` MCP API (`$0.015/call`):** https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
-- **Fixed-Fee Turnkey B2B Storefront Remediation:** mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation
+- **Fixed-Fee Turnkey B2B Storefront Remediation:** https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation
 
 ## High-Intent Marketplace Search Tags
 `obsidian-plugin`, `compliance`, `eu-ai-act`, `wcag-2-2`, `european-accessibility-act`, `audit-checklist`, `product-management`, `local-first`
