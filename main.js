@@ -1,13 +1,13 @@
 'use strict';
 /**
- * RBVIV Systems — EU AI Act & WCAG 2.2 AA Compliance Audit Vault Plugin (v2.1.0 Freemium + Paid Cloud API)
+ * RBVIV Systems — EU AI Act & WCAG 2.2 AA Compliance Audit Vault Plugin (v2.1.1 Freemium + Paid Cloud API)
  * Free Local Preview: Audits up to 3 Markdown notes per run locally so users can evaluate instantly.
  * Paid Pro / Batch Tier: Full-vault batch audits, automated WCAG/EAA remediation diffs, and regulatory filings
  * execute via RBVIV Systems' paid cloud endpoints (Apify Pay-Per-Event $0.025/page or Base USDC x402 $0.015/call).
  * Security invariant: ZERO client-side HMAC secrets; all paid entitlements are enforced server-side.
  */
 
-const PLUGIN_VERSION = '2.1.0';
+const PLUGIN_VERSION = '2.1.1';
 const FREE_PREVIEW_NOTE_LIMIT = 3;
 const PAID_APIFY_WCAG_ENDPOINT = 'https://api.apify.com/v2/acts/rbviv-systems~wcag-eaa-storefront-auditor/run-sync-get-dataset-items';
 const PAID_X402_MCP_ENDPOINT = 'https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp';

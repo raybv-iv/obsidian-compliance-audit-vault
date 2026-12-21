@@ -1,0 +1,15 @@
+/* RBVIV Systems — Compliance & Hash-Chained Audit Vault (v2.1.1) */
+.rbviv-audit-vault-panel {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+}
+
+.rbviv-audit-vault-finding {
+  margin: 6px 0;
+  padding: 6px 10px;
+  border-left: 3px solid #38bdf8;
+  background: var(--background-primary);
+  font-size: 0.9em;
+}
